@@ -6,36 +6,36 @@
 <text x="49" y="178" dy=".34em" font-family="Georgia,serif" font-size="25" fill="#ede4d3" text-anchor="start">TypeScript</text>
 <text x="890" y="178" dy=".34em" font-family="Consolas,monospace" font-size="19" fill="#ede4d3" text-anchor="middle">3</text>
 <path d="M410 178H680" stroke="#514a49"/>
-<rect x="410" y="174" width="129.55" height="8" fill="#d3838e" mask="url(#cuts)"/>
-<path d="M539.55 174v8" stroke="#d3838e"/>
-<text x="708" y="178" dy=".34em" font-family="Consolas,monospace" font-size="18" fill="#ede4d3" text-anchor="start">48.0%</text>
+<rect x="410" y="174" width="128.84" height="8" fill="#d3838e" mask="url(#cuts)"/>
+<path d="M538.84 174v8" stroke="#d3838e"/>
+<text x="708" y="178" dy=".34em" font-family="Consolas,monospace" font-size="18" fill="#ede4d3" text-anchor="start">47.7%</text>
 <path d="M49 209H951" stroke="#413d3e"/>
 <text x="49" y="240" dy=".34em" font-family="Georgia,serif" font-size="25" fill="#ede4d3" text-anchor="start">C</text>
 <text x="890" y="240" dy=".34em" font-family="Consolas,monospace" font-size="19" fill="#ede4d3" text-anchor="middle">3</text>
 <path d="M410 240H680" stroke="#514a49"/>
-<rect x="410" y="236" width="57.32" height="8" fill="#c6b9a5" mask="url(#cuts)"/>
-<path d="M467.32 236v8" stroke="#c6b9a5"/>
-<text x="708" y="240" dy=".34em" font-family="Consolas,monospace" font-size="18" fill="#ede4d3" text-anchor="start">21.2%</text>
+<rect x="410" y="236" width="57.02" height="8" fill="#c6b9a5" mask="url(#cuts)"/>
+<path d="M467.02 236v8" stroke="#c6b9a5"/>
+<text x="708" y="240" dy=".34em" font-family="Consolas,monospace" font-size="18" fill="#ede4d3" text-anchor="start">21.1%</text>
 <path d="M49 271H951" stroke="#413d3e"/>
 <text x="49" y="302" dy=".34em" font-family="Georgia,serif" font-size="25" fill="#ede4d3" text-anchor="start">Python</text>
 <text x="890" y="302" dy=".34em" font-family="Consolas,monospace" font-size="19" fill="#ede4d3" text-anchor="middle">12</text>
 <path d="M410 302H680" stroke="#514a49"/>
-<rect x="410" y="298" width="54.65" height="8" fill="#c6b9a5" mask="url(#cuts)"/>
-<path d="M464.65 298v8" stroke="#c6b9a5"/>
-<text x="708" y="302" dy=".34em" font-family="Consolas,monospace" font-size="18" fill="#ede4d3" text-anchor="start">20.2%</text>
+<rect x="410" y="298" width="54.35" height="8" fill="#c6b9a5" mask="url(#cuts)"/>
+<path d="M464.35 298v8" stroke="#c6b9a5"/>
+<text x="708" y="302" dy=".34em" font-family="Consolas,monospace" font-size="18" fill="#ede4d3" text-anchor="start">20.1%</text>
 <path d="M49 333H951" stroke="#413d3e"/>
 <text x="49" y="364" dy=".34em" font-family="Georgia,serif" font-size="25" fill="#ede4d3" text-anchor="start">C++</text>
 <text x="890" y="364" dy=".34em" font-family="Consolas,monospace" font-size="19" fill="#ede4d3" text-anchor="middle">3</text>
 <path d="M410 364H680" stroke="#514a49"/>
-<rect x="410" y="360" width="19.44" height="8" fill="#c6b9a5" mask="url(#cuts)"/>
-<path d="M429.44 360v8" stroke="#c6b9a5"/>
+<rect x="410" y="360" width="19.33" height="8" fill="#c6b9a5" mask="url(#cuts)"/>
+<path d="M429.33 360v8" stroke="#c6b9a5"/>
 <text x="708" y="364" dy=".34em" font-family="Consolas,monospace" font-size="18" fill="#ede4d3" text-anchor="start">7.2%</text>
 <path d="M49 395H951" stroke="#413d3e"/>
 <text x="49" y="426" dy=".34em" font-family="Georgia,serif" font-size="25" fill="#ede4d3" text-anchor="start">JavaScript</text>
 <text x="890" y="426" dy=".34em" font-family="Consolas,monospace" font-size="19" fill="#ede4d3" text-anchor="middle">11</text>
 <path d="M410 426H680" stroke="#514a49"/>
-<rect x="410" y="422" width="7.75" height="8" fill="#c6b9a5" mask="url(#cuts)"/>
-<path d="M417.75 422v8" stroke="#c6b9a5"/>
-<text x="708" y="426" dy=".34em" font-family="Consolas,monospace" font-size="18" fill="#ede4d3" text-anchor="start">2.9%</text>
+<rect x="410" y="422" width="9.15" height="8" fill="#c6b9a5" mask="url(#cuts)"/>
+<path d="M419.15 422v8" stroke="#c6b9a5"/>
+<text x="708" y="426" dy=".34em" font-family="Consolas,monospace" font-size="18" fill="#ede4d3" text-anchor="start">3.4%</text>
 <path d="M49 457H951" stroke="#413d3e"/>
 </svg>
