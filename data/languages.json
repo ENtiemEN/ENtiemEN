@@ -82,5 +82,17 @@
     "MATLAB": 0.04,
     "Python": 20.13,
     "TypeScript": 47.72
+  },
+  "2026-12-02": {
+    "Batchfile": 0.07,
+    "C": 21.12,
+    "C#": 0.19,
+    "C++": 7.16,
+    "CMake": 0.18,
+    "JavaScript": 3.39,
+    "Julia": 0.01,
+    "MATLAB": 0.04,
+    "Python": 20.13,
+    "TypeScript": 47.72
   }
 }
