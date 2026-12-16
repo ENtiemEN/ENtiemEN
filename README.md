@@ -4,7 +4,7 @@
 
 <!-- language-card:start -->
 <picture>
-  <source media="(max-width: 600px)" srcset="assets/languages/mobile-bbc8884cea3b9d4b.svg">
-  <img src="assets/languages/desktop-cf76f2bd930e043a.svg" alt="Languages by code share. TypeScript: 47.7% in 5 repositories; Python: 23.9% in 13 repositories; C: 18.4% in 3 repositories; C++: 6.2% in 3 repositories; JavaScript: 3.0% in 13 repositories" width="100%">
+  <source media="(max-width: 600px)" srcset="assets/languages/mobile-d6cead03400ad339.svg">
+  <img src="assets/languages/desktop-f60009e2bc576ae2.svg" alt="Languages by code share. TypeScript: 47.8% in 5 repositories; Python: 24.6% in 13 repositories; C: 17.8% in 3 repositories; C++: 6.0% in 3 repositories; JavaScript: 3.0% in 13 repositories" width="100%">
 </picture>
 <!-- language-card:end -->

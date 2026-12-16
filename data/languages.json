@@ -267,16 +267,16 @@
   },
   "2026-12-16": {
     "Batchfile": 0.06,
-    "C": 18.43,
+    "C": 17.76,
     "C#": 0.16,
-    "C++": 6.25,
-    "CMake": 0.16,
-    "Java": 0.26,
-    "JavaScript": 2.99,
+    "C++": 6.02,
+    "CMake": 0.15,
+    "Java": 0.25,
+    "JavaScript": 3.05,
     "Julia": 0.01,
     "MATLAB": 0.03,
-    "Python": 23.9,
-    "Shell": 0.03,
-    "TypeScript": 47.71
+    "Python": 24.61,
+    "TeX": 0.14,
+    "TypeScript": 47.76
   }
 }
