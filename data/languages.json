@@ -306,5 +306,19 @@
     "Python": 23.88,
     "TeX": 0.16,
     "TypeScript": 48.87
+  },
+  "2026-12-19": {
+    "Batchfile": 0.06,
+    "C": 17.48,
+    "C#": 0.15,
+    "C++": 5.93,
+    "CMake": 0.15,
+    "Java": 0.25,
+    "JavaScript": 3.05,
+    "Julia": 0.01,
+    "MATLAB": 0.03,
+    "Python": 23.88,
+    "TeX": 0.16,
+    "TypeScript": 48.87
   }
 }
